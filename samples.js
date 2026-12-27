@@ -111,6 +111,19 @@
     list.replaceChildren(frag);
   }
 
+  function isSafeHref(href) {
+    if (typeof href !== 'string') return false;
+    const trimmed = href.trim();
+    if (!trimmed || trimmed.startsWith('//')) return false;
+    if (/[\u0000-\u001f\u007f]/.test(trimmed)) return false;
+    const schemeMatch = /^([a-zA-Z][a-zA-Z0-9+.-]*):/.exec(trimmed);
+    if (schemeMatch) {
+      const scheme = schemeMatch[1].toLowerCase();
+      return scheme === 'http' || scheme === 'https';
+    }
+    return true;
+  }
+
   function renderContactPlaceholders() {
     const cta = document.getElementById('contact-cta');
     if (!cta) return;
@@ -119,10 +132,10 @@
     const frag = document.createDocumentFragment();
 
     items.forEach((item) => {
-      if (item.href) {
+      if (isSafeHref(item.href)) {
         const a = document.createElement('a');
         a.className = 'cta-link';
-        a.href = item.href;
+        a.href = item.href.trim();
         a.target = '_blank';
         a.rel = 'noopener noreferrer';
         a.textContent = item.label;

@@ -51,6 +51,10 @@ canvas {
   display: block;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 :focus-visible {
   outline: 3px solid var(--vio);
   outline-offset: 3px;

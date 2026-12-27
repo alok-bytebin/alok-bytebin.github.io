@@ -292,12 +292,12 @@
   );
 
   const steps = [
-    ['Find', 'Searches your database structure for the tables that fit the question.'],
+    ['Find', 'Looks up related table descriptions.'],
     ['Plan', 'Works out which tables to use and how they join.'],
     ['Write', 'Turns the plan into a PostgreSQL query.'],
     [
       'Check',
-      'Blocks commands that change data, checks the syntax and estimates the cost. If a check fails, it writes the query again.',
+      'Blocks common write commands such as INSERT, UPDATE and DELETE, checks the syntax and estimates the cost. If the safety, syntax or cost check fails, it tries writing the query again.',
     ],
     ['Answer', 'Tests the query on a small sample, runs it, then explains the result.'],
   ];
