@@ -1,398 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alok Anand — AI &amp; Forward Deployed Engineer</title>
-  <meta
-    name="description"
-    content="Portfolio of Alok Anand, AI &amp; Forward Deployed Engineer building schema-grounded SQL agents, plugin-based agent runtimes, and observable multi-agent systems."
-  />
-  <meta property="og:title" content="Alok Anand — AI &amp; Forward Deployed Engineer" />
-  <meta
-    property="og:description"
-    content="Shipping production AI agents &amp; RAG systems that hold up in enterprise environments."
-  />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://alok-bytebin.github.io/" />
-  <meta property="og:image" content="https://alok-bytebin.github.io/assets/hero-systems-v3.jpg" />
-  <link
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0a'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%2310b981'/%3E%3C/svg%3E"
-  />
-  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Alok Anand — AI &amp; Forward Deployed Engineer. AI agents that check before they act, connecting language models to real company data.">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="canonical" href="https://alok-bytebin.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alok-bytebin.github.io/">
+  <meta property="og:title" content="Alok Anand — AI &amp; Forward Deployed Engineer">
+  <meta property="og:description" content="AI agents that check before they act. I connect language models to real company data.">
+  <meta property="og:image" content="https://alok-bytebin.github.io/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Alok Anand — AI agents that check before they act">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alok Anand — AI &amp; Forward Deployed Engineer">
+  <meta name="twitter:description" content="AI agents that check before they act. I connect language models to real company data.">
+  <meta name="twitter:image" content="https://alok-bytebin.github.io/assets/og-card.png">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- All labelled sample placeholders live in one place: samples.js -->
+  <script src="samples.js" defer></script>
+  <script src="main.js" defer></script>
 </head>
 <body id="top">
-  <div class="page-shell">
-    <div class="site">
-      <!-- Top Navigation Bar -->
-      <header class="navbar">
-        <a href="#top" class="brand" aria-label="Alok Anand home">
-          <span class="dot" aria-hidden="true"></span>
-          <span class="brand-name">Alok Anand</span>
-          <span class="brand-domain mono">· alok-bytebin.github.io</span>
-        </a>
-        <nav class="nav-menu" aria-label="Primary navigation">
-          <a href="#architecture" class="nav-link">Architecture</a>
-          <a href="#systems" class="nav-link">Systems</a>
-          <a href="#primitives" class="nav-link">Primitives</a>
-          <a href="#contact" class="nav-cta">Contact</a>
-        </nav>
-      </header>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-      <main>
-        <!-- Hero Split -->
-        <section class="hero" aria-labelledby="hero-heading">
-          <div class="hero-grid">
-            <div class="hero-copy">
-              <div class="eyebrow mono">AI &amp; Forward Deployed Engineer · Open to Roles</div>
-              <h1 id="hero-heading">
-                Shipping production AI agents &amp; RAG systems that hold up in enterprise environments.
-              </h1>
-              <p>
-                I bridge frontier models and messy enterprise data—building schema-grounded SQL
-                agents, plugin-based agent runtimes, and observable multi-agent workflows.
-              </p>
-              <div class="cta-row">
-                <a href="#systems" class="btn btn-primary">Explore Systems</a>
-                <a
-                  href="https://github.com/alok-bytebin"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-secondary"
-                >
-                  GitHub · alok-bytebin
-                </a>
-                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-              </div>
-              <div class="proof-bar mono">
-                <span>Python · TypeScript · PostgreSQL</span>
-                <span class="sep" aria-hidden="true">|</span>
-                <span>LangGraph · Gemini · MCP · Evals</span>
-              </div>
-            </div>
-            <div class="hero-visual">
-              <img
-                src="assets/hero-systems-v3.jpg"
-                alt="AI and Forward Deployed Engineering systems architecture visualization"
-                width="1344"
-                height="756"
-                loading="eager"
-              />
-            </div>
-          </div>
-        </section>
+  <div class="pf">
+    <header class="dark hero">
+      <canvas id="head" role="img" aria-label="A face made of points, half human and half machine, that turns toward the cursor"></canvas>
 
-        <!-- 3 Value Pillars -->
-        <section id="architecture" class="pillars" aria-label="Engineering principles">
-          <div class="pillar">
-            <div class="pillar-num mono">01 · DETERMINISTIC BOUNDARIES</div>
-            <h2>Guardrailed Tool Execution</h2>
-            <p>Read-only SQL validators, Pydantic schemas, and strict permission boundaries.</p>
-          </div>
-          <div class="pillar">
-            <div class="pillar-num mono">02 · SELF-CORRECTION</div>
-            <h2>Observable Agent Loops</h2>
-            <p>Structured error recovery, execution traces, and latency/cost telemetry.</p>
-          </div>
-          <div class="pillar">
-            <div class="pillar-num mono">03 · FDE EXECUTION</div>
-            <h2>Prototype to Production</h2>
-            <p>Containerized deployments, eval suites, and clear business-KPI framing.</p>
-          </div>
-        </section>
+      <nav aria-label="Primary navigation">
+        <a class="brand" href="#top">Alok Anand</a>
+        <a href="#work">Work</a>
+        <a href="#exp">Experience</a>
+        <a class="pill" href="#contact">Get in touch</a>
+      </nav>
 
-        <!-- Visual Product Showcase -->
-        <section id="systems" class="section" aria-labelledby="systems-heading">
-          <div class="sec-header">
-            <h2 id="systems-heading" class="sec-title">Featured Systems</h2>
-            <span class="sec-sub mono">Production architecture &amp; live product previews</span>
-          </div>
+      <div class="say">
+        <h1>AI agents that <span class="v">check</span> before they <span class="l">act</span></h1>
+        <p>I’m an AI and Forward Deployed Engineer. I connect language models to real company data.</p>
+        <a class="btn" href="#work">See my work</a>
+      </div>
 
-          <div class="showcase-grid">
-            <!-- Card 1: deepseek-harness -->
-            <article class="project-card">
-              <a
-                href="https://github.com/alok-bytebin/deepseek-harness"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-shot"
-                aria-label="Open deepseek-harness repository on GitHub"
-              >
-                <img
-                  src="assets/harness-ui-v3.jpg"
-                  alt="deepseek-harness plugin-based agent runtime interface preview"
-                  width="1344"
-                  height="756"
-                  loading="lazy"
-                />
-              </a>
-              <div class="project-body">
-                <div class="project-head">
-                  <h3>
-                    <a
-                      href="https://github.com/alok-bytebin/deepseek-harness"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="project-title-link"
-                    >
-                      deepseek-harness
-                    </a>
-                  </h3>
-                  <span class="pill-green mono">Agent Runtime</span>
-                </div>
-                <p class="project-desc">
-                  Everything-is-a-plugin agent harness separating model routing, tool sandboxes, and
-                  observability into typed contracts.
-                </p>
-                <div class="card-footer">
-                  <div class="tags mono">
-                    <span class="tag">Python</span>
-                    <span class="tag">Plugin Registry</span>
-                    <span class="tag">Sandboxes</span>
-                  </div>
-                  <a
-                    href="https://github.com/alok-bytebin/deepseek-harness"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="repo-link mono"
-                  >
-                    Repository ↗
-                  </a>
-                </div>
-              </div>
-            </article>
+      <ul class="can" aria-label="Focus areas">
+        <li>AI agents</li>
+        <li>Database questions</li>
+        <li>Vector search</li>
+        <li>Safety checks</li>
+      </ul>
+    </header>
 
-            <!-- Card 2: ai-agent-sql-query -->
-            <article class="project-card">
-              <a
-                href="https://github.com/alok-bytebin/ai-agent-sql-query"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-shot"
-                aria-label="Open ai-agent-sql-query repository on GitHub"
-              >
-                <img
-                  src="assets/sql-agent-ui-v3.jpg"
-                  alt="ai-agent-sql-query PostgreSQL RAG agent dashboard preview"
-                  width="1344"
-                  height="756"
-                  loading="lazy"
-                />
-              </a>
-              <div class="project-body">
-                <div class="project-head">
-                  <h3>
-                    <a
-                      href="https://github.com/alok-bytebin/ai-agent-sql-query"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="project-title-link"
-                    >
-                      ai-agent-sql-query
-                    </a>
-                  </h3>
-                  <span class="pill-green mono">Read-Only Verified</span>
-                </div>
-                <p class="project-desc">
-                  LangGraph &amp; Gemini RAG agent over PostgreSQL with schema inspection, SQL
-                  validation, and automatic error recovery.
-                </p>
-                <details class="trace">
-                  <summary class="mono">
-                    <span class="trace-caret" aria-hidden="true">▸</span>
-                    Inspect Self-Correction Execution Trace
-                  </summary>
-                  <div class="trace-steps mono">
-                    <div><span class="ok">1. schema_inspect</span> → indexed 4 tables + FK graph</div>
-                    <div><span class="warn">2. sql_exec</span> → ERROR: column &quot;rev&quot; does not exist</div>
-                    <div><span class="ok">3. self_correct</span> → rewrote with SUM(quantity * price)</div>
-                    <div><span class="ok">4. validator_pass</span> → SELECT-only verified · grounded output</div>
-                  </div>
-                </details>
-                <div class="card-footer">
-                  <div class="tags mono">
-                    <span class="tag">LangGraph</span>
-                    <span class="tag">Gemini</span>
-                    <span class="tag">PostgreSQL</span>
-                  </div>
-                  <a
-                    href="https://github.com/alok-bytebin/ai-agent-sql-query"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="repo-link mono"
-                  >
-                    Repository ↗
-                  </a>
-                </div>
-              </div>
-            </article>
-          </div>
+    <main id="main">
+      <div class="tools" aria-label="Core technologies">
+        <span>LangGraph</span>
+        <span>Gemini</span>
+        <span>PostgreSQL</span>
+        <span>FAISS</span>
+        <span>Python</span>
+      </div>
 
-          <!-- Secondary Projects -->
-          <div class="mini-grid">
-            <article class="mini-card">
-              <div class="project-head">
-                <h3>
-                  <a
-                    href="https://github.com/alok-bytebin/ResumeRadar"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-title-link"
-                  >
-                    ResumeRadar
-                  </a>
-                </h3>
-                <span class="pill-green mono">Eval Pipeline</span>
-              </div>
-              <p class="project-desc">
-                Unstructured-to-structured evaluation pipeline converting resumes and JDs into
-                deterministic Pydantic skill-gap reports.
-              </p>
-              <div class="card-footer">
-                <div class="tags mono">
-                  <span class="tag">Python</span>
-                  <span class="tag">Semantic Matching</span>
-                  <span class="tag">Pydantic</span>
-                </div>
-                <a
-                  href="https://github.com/alok-bytebin/ResumeRadar"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="repo-link mono"
-                >
-                  Repository ↗
-                </a>
-              </div>
-            </article>
+      <section class="dark how" aria-labelledby="how-heading">
+        <h2 id="how-heading">From question to answer</h2>
+        <div class="stage">
+          <div class="big" id="big" role="group" aria-label="Agent pipeline steps">
+            <button type="button" data-step="0" aria-pressed="false" aria-controls="desc">Find</button>
+            <button type="button" data-step="1" aria-pressed="false" aria-controls="desc">Plan</button>
+            <button type="button" data-step="2" aria-pressed="false" aria-controls="desc">Write</button>
+            <button type="button" data-step="3" aria-pressed="true" aria-controls="desc">Check</button>
+            <button type="button" data-step="4" aria-pressed="false" aria-controls="desc">Answer</button>
+          </div>
+          <canvas id="obj" aria-hidden="true"></canvas>
+        </div>
+        <p id="desc" aria-live="polite">Blocks commands that change data, checks the syntax and estimates the cost. If a check fails, it writes the query again.</p>
+      </section>
 
-            <article class="mini-card">
-              <div class="project-head">
-                <h3>
-                  <a
-                    href="https://github.com/alok-bytebin/OpenMAIC"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-title-link"
-                  >
-                    OpenMAIC
-                  </a>
-                </h3>
-                <span class="pill-green mono">Multi-Agent UX</span>
-              </div>
-              <p class="project-desc">
-                Multi-agent interactive classroom coordinating teacher, peer, and quiz agents with
-                turn-taking state synchronization.
-              </p>
-              <div class="card-footer">
-                <div class="tags mono">
-                  <span class="tag">Multi-Agent</span>
-                  <span class="tag">State Machine</span>
-                  <span class="tag">Streaming</span>
-                </div>
-                <a
-                  href="https://github.com/alok-bytebin/OpenMAIC"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="repo-link mono"
-                >
-                  Repository ↗
-                </a>
-              </div>
-            </article>
-          </div>
-        </section>
+      <section class="dark work" id="work" aria-labelledby="work-heading">
+        <div class="t">
+          <h2 id="work-heading">SQL agent for PostgreSQL</h2>
+          <p>Ask a question in plain English. The agent writes the query, blocks anything that would change data, and explains the result.</p>
+          <a class="btn" href="https://github.com/alok-bytebin/ai-agent-sql-query" target="_blank" rel="noopener noreferrer">View the code</a>
+        </div>
+        <canvas id="orb" aria-hidden="true"></canvas>
+      </section>
 
-        <!-- Component Registry / Engineering Primitives -->
-        <section id="primitives" class="section" aria-labelledby="primitives-heading">
-          <div class="sec-header">
-            <h2 id="primitives-heading" class="sec-title">Component Registry</h2>
-            <span class="sec-sub mono">Reusable engineering primitives across repos</span>
-          </div>
-          <div class="table-wrap">
-            <table class="registry">
-              <thead>
-                <tr>
-                  <th scope="col">Primitive</th>
-                  <th scope="col">Problem Solved</th>
-                  <th scope="col">Source Repo</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td class="mono primitive-name">SQL Guardrail Validator</td>
-                  <td>Blocks mutating queries &amp; catches schema drift pre-execution</td>
-                  <td class="mono">
-                    <a
-                      href="https://github.com/alok-bytebin/ai-agent-sql-query"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="table-link"
-                    >
-                      ai-agent-sql-query ↗
-                    </a>
-                  </td>
-                </tr>
-                <tr>
-                  <td class="mono primitive-name">Plugin Contract Interface</td>
-                  <td>Hot-swappable tools with timeout &amp; error boundaries</td>
-                  <td class="mono">
-                    <a
-                      href="https://github.com/alok-bytebin/deepseek-harness"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="table-link"
-                    >
-                      deepseek-harness ↗
-                    </a>
-                  </td>
-                </tr>
-                <tr>
-                  <td class="mono primitive-name">Structured Rubric Scorer</td>
-                  <td>Deterministic JSON gap scoring across unstructured PDFs</td>
-                  <td class="mono">
-                    <a
-                      href="https://github.com/alok-bytebin/ResumeRadar"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="table-link"
-                    >
-                      ResumeRadar ↗
-                    </a>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
+      <!-- Sample entries populated from samples.js (swap or remove all samples in samples.js) -->
+      <section class="card" id="exp" aria-labelledby="exp-heading">
+        <h2 id="exp-heading">Experience</h2>
+        <div id="exp-list"></div>
+      </section>
+    </main>
 
-        <!-- Bottom CTA Banner -->
-        <section id="contact" class="cta-banner" aria-labelledby="contact-heading">
-          <div>
-            <h2 id="contact-heading">Looking for an AI or Forward Deployed Engineer?</h2>
-            <p>Available for full-time engineering roles and high-impact AI system builds.</p>
-          </div>
-          <div class="cta-row cta-row-inline">
-            <a href="mailto:alok@almabetter.com" class="btn btn-primary">Email Alok</a>
-            <a
-              href="https://github.com/alok-bytebin"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-secondary"
-            >
-              GitHub Profile ↗
-            </a>
-          </div>
-        </section>
-      </main>
-
-      <!-- Footer -->
-      <footer class="site-footer mono">
-        <span>Alok Anand · AI &amp; Forward Deployed Engineer</span>
-        <a href="#top" class="footer-link">Back to top ↑</a>
-      </footer>
-    </div>
+    <footer class="end" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Let’s put AI to work on your data</h2>
+      <div class="cta" id="contact-cta">
+        <a class="btn" href="mailto:alok@almabetter.com">Email Alok</a>
+        <a class="cta-link" href="https://github.com/alok-bytebin" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <!-- Sample contact spots (LinkedIn, Résumé) appended from samples.js -->
+      </div>
+    </footer>
   </div>
 </body>
 </html>
